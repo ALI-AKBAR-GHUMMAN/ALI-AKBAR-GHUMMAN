@@ -1,5 +1,5 @@
 # Hi, I'm ALI AKBAR 👋
-Data Science student 5th semester from Islamia University Bahawalpur, Pakistan.
+Data Science student (5th semester) at Islamia University Bahawalpur, Pakistan.
 
 ## What I'm learning
 - Python (Pandas, NumPy, Matplotlib)

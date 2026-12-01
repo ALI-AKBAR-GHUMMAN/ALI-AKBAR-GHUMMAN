@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm [ALI AKBAR] 👋
+Data Science student (5th semester) from [BAHAWALPUR], Pakistan.
 
-<!--
-**ALI-AKBAR-GHUMMAN/ALI-AKBAR-GHUMMAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm learning
+- Python (Pandas, NumPy, Matplotlib)
+- SQL (joins, window functions)
+- Building real data projects
 
-Here are some ideas to get you started:
+## Projects
+- Coming soon
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect
+LinkedIn: [https://www.linkedin.com/in/ali-akbar-164279352]
